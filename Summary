@@ -1,0 +1,27 @@
+Django Resume Project – Summary
+
+Approach:
+I created a Django project and app, configured URL routing, and built a view function returning a resume dictionary with name, age, gender, email, skills, and education. The data was dynamically rendered in HTML using {% extends %}, {{ variable }}, {% for %}, and {% if %} tags. Gender-specific emojis (👨, 👩, 🧑) were displayed conditionally. Static files (CSS/images) were included using {% static %} for styling.
+
+Challenges:
+
+Committing and pushing the project to GitHub correctly.
+
+Looping through nested dictionaries in templates.
+
+Implementing precise conditional logic for gender display.
+
+Linking static files properly.
+
+Learning Outcomes:
+
+Gained hands-on experience with Django project/app setup, URL routing, view-context handling, and template rendering.
+
+Learned to use loops, variables, inheritance, and conditional tags effectively.
+
+Improved understanding of static asset integration and project organization.
+
+Enhanced problem-solving skills in debugging templates and Git workflow.
+
+Conclusion:
+This project reinforced the flow of data from backend to frontend, dynamic rendering in templates, and clean code organization in Django.
